@@ -1,0 +1,45 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "poppins";
+}
+body {
+  background: rgb(233, 228, 228);
+}
+.title {
+  position: relative;
+  top: 40px;
+}
+img {
+  width: 350px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.row {
+  position: relative;
+  top: 120px;
+}
+h3 {
+  position: relative;
+  top: 20px;
+  font-size: 23px;
+}
+.des {
+  position: relative;
+  top: 15px;
+}
+h1 {
+  font-size: xx-large;
+}
+img:hover {
+  border-radius: 45px;
+  transition: 0.6s;
+  transform: translateY(-20px);
+  cursor: pointer;
+  filter: grayscale(40%) brightness(100%);
+}
+.hitler:hover {
+  filter: brightness(105%);
+}
